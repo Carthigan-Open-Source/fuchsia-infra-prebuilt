@@ -1,0 +1,14 @@
+# Copyright 2018 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+# Syntax: https://godoc.org/go.chromium.org/luci/cipd/client/cipd/ensure
+
+$VerifiedPlatform linux-amd64
+$VerifiedPlatform mac-amd64
+
+$ParanoidMode CheckPresence
+
+@Subdir tools/flatten_buildbucket_cfg
+# flatten_buildbucket_cfg
+infra/tools/flatten_buildbucket_cfg git_revision:53bfba64094c82c36d8c12915ea85de4d226937f
