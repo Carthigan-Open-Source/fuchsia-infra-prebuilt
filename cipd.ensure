@@ -15,7 +15,7 @@ infra/tools/flatten_buildbucket_cfg git_revision:53bfba64094c82c36d8c12915ea85de
 
 @Subdir tools
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform}
+infra/tools/luci/gerrit/${platform} git_revision:097a573db80365c08fd059fff2262a1b88fcb80b
 
 # Isolated
 infra/tools/luci/isolated git_revision:52918bdb091cd899eea42df74f85565054e9ec7e
