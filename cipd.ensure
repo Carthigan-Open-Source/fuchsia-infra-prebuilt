@@ -14,6 +14,9 @@ $ParanoidMode CheckPresence
 infra/tools/flatten_buildbucket_cfg git_revision:53bfba64094c82c36d8c12915ea85de4d226937f
 
 @Subdir tools
+# Crimson CLI
+infra/machine-db/crimson/${platform} git_revision:d383af8a6b5391c52c4c6f40af020e835fc49aae
+
 # Gerrit CLI
 infra/tools/luci/gerrit/${platform} git_revision:097a573db80365c08fd059fff2262a1b88fcb80b
 
