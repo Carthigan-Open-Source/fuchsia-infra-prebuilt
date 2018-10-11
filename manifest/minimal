@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <projects>
+    <project name="infra/prebuilt"
+             path="infra/prebuilt"
+             remote="https://fuchsia.googlesource.com/infra/prebuilt"
+             gerrithost="https://fuchsia-review.googlesource.com"/>
+  </projects>
+  <hooks>
+    <hook name="update-prebuilt"
+          project="fuchsia-infra/prebuilt"
+          action="update.sh"/>
+  </hooks>
+</manifest>
