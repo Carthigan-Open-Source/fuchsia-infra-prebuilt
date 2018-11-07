@@ -8,7 +8,7 @@
   </projects>
   <hooks>
     <hook name="update-prebuilt"
-          project="fuchsia-infra/prebuilt"
+          project="infra/prebuilt"
           action="update.sh"/>
   </hooks>
 </manifest>
