@@ -11,23 +11,23 @@ $ParanoidMode CheckPresence
 
 @Subdir tools/flatten_buildbucket_cfg
 # flatten_buildbucket_cfg
-infra/tools/flatten_buildbucket_cfg git_revision:53bfba64094c82c36d8c12915ea85de4d226937f
+infra/tools/flatten_buildbucket_cfg git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 @Subdir tools
 # Crimson CLI
-infra/machine-db/crimson/${platform} git_revision:d383af8a6b5391c52c4c6f40af020e835fc49aae
+infra/machine-db/crimson/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:097a573db80365c08fd059fff2262a1b88fcb80b
+infra/tools/luci/gerrit/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:52918bdb091cd899eea42df74f85565054e9ec7e
+infra/tools/luci/isolated/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:522debceb9aeba7dbce7f811687a640656d4e8cd
+infra/tools/luci/led/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:cf9d281c2ff478928ff11dfa4995d09a97046990
+infra/tools/luci/logdog/logdog/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:9a931a5307c46b16b1c12e01e8239d4a73830b89
+infra/tools/luci/vpython/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
