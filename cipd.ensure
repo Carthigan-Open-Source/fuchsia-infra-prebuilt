@@ -30,7 +30,7 @@ infra/tools/luci/led/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0
 infra/tools/luci/logdog/logdog/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform}  git_revision:945172c134b5bfd42d4ac5edce3cb681d26dc75f
+infra/tools/luci/lucicfg/${platform}  git_revision:cbdbe56177e03680b77d0ac8e863d035ee8ad95f
 
 # vpython
 infra/tools/luci/vpython/${platform} git_revision:2237a617181dbfcee8b37f94a5b7d834f0f69fb0
