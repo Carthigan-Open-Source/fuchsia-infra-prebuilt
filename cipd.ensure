@@ -17,6 +17,9 @@ infra/tools/flatten_buildbucket_cfg git_revision:f63aa58d9c396d7e910d8b1ac8ae3d1
 # Crimson CLI
 infra/machine-db/crimson/${platform} git_revision:f63aa58d9c396d7e910d8b1ac8ae3d15c0d5be1a
 
+# Buildbucket CLI
+infra/tools/bb/${platform} git_revision:080c945efd74d45e9edac5d5b6cc598bbe106593
+
 # Gerrit CLI
 infra/tools/luci/gerrit/${platform} git_revision:f63aa58d9c396d7e910d8b1ac8ae3d15c0d5be1a
 
