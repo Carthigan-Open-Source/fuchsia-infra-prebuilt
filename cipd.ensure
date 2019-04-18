@@ -37,3 +37,6 @@ infra/tools/luci/lucicfg/${platform}  git_revision:f63aa58d9c396d7e910d8b1ac8ae3
 
 # vpython
 infra/tools/luci/vpython/${platform} git_revision:f63aa58d9c396d7e910d8b1ac8ae3d15c0d5be1a
+
+# YAPF
+infra/tools/yapf git_revision:080c945efd74d45e9edac5d5b6cc598bbe106593
