@@ -11,7 +11,7 @@ $ParanoidMode CheckPresence
 
 @Subdir tools/flatten_buildbucket_cfg
 # flatten_buildbucket_cfg
-infra/tools/flatten_buildbucket_cfg git_revision:f63aa58d9c396d7e910d8b1ac8ae3d15c0d5be1a
+infra/tools/flatten_buildbucket_cfg git_revision:4956df0d44a42779ac13d4363c81bda88124d976
 
 @Subdir tools
 # Crimson CLI
