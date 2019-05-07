@@ -41,5 +41,8 @@ infra/tools/luci/lucicfg/${platform}  git_revision:a3fffc0930f82e7653250c3ae68c2
 # vpython
 infra/tools/luci/vpython/${platform} git_revision:a3fffc0930f82e7653250c3ae68c2642f3db61d0
 
+# preview_email
+infra/tools/preview_email/${platform}  git_revision:f884439683c62e9b5a9dd627faf74c042cf77f06
+
 # YAPF
 infra/tools/yapf git_revision:a3fffc0930f82e7653250c3ae68c2642f3db61d0
