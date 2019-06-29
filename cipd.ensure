@@ -21,7 +21,7 @@ infra/machine-db/crimson/${platform} git_revision:a83a23648b9badaf8a58847c95caeb
 infra/tools/bb/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
 
 # Fxicfg tool
-fuchsia/infra/fxicfg/${platform} git_revision:87b96f942c763ace110185cf2bc0686c420731f3
+fuchsia/infra/fxicfg/${platform} git_revision:d4f126312b260aed0ecbc11dd517102cf38d8cfa
 
 # Gerrit CLI
 infra/tools/luci/gerrit/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
