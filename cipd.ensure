@@ -11,38 +11,38 @@ $ParanoidMode CheckPresence
 
 @Subdir tools/flatten_buildbucket_cfg
 # flatten_buildbucket_cfg
-infra/tools/flatten_buildbucket_cfg git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/flatten_buildbucket_cfg git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 @Subdir tools
 # Crimson CLI
-infra/machine-db/crimson/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/machine-db/crimson/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/bb/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # Fxicfg tool
 fuchsia/infra/fxicfg/${platform} git_revision:d4f126312b260aed0ecbc11dd517102cf38d8cfa
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/luci/gerrit/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/luci/isolated/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/luci/led/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/luci/logdog/logdog/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform}  git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/luci/lucicfg/${platform}  git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/luci/vpython/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # preview_email
-infra/tools/preview_email/${platform}  git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/preview_email/${platform}  git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # YAPF
-infra/tools/yapf git_revision:a83a23648b9badaf8a58847c95caeb67c7afee3b
+infra/tools/yapf git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
