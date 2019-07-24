@@ -9,37 +9,31 @@ $VerifiedPlatform mac-amd64
 
 $ParanoidMode CheckPresence
 
-@Subdir tools/flatten_buildbucket_cfg
-# flatten_buildbucket_cfg
-infra/tools/flatten_buildbucket_cfg git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
-
 @Subdir tools
-# Crimson CLI
-infra/machine-db/crimson/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/bb/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/luci/gerrit/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/luci/isolated/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/luci/led/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/luci/logdog/logdog/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform}  git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/luci/lucicfg/${platform}  git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/luci/vpython/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # preview_email
-infra/tools/preview_email/${platform}  git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/preview_email/${platform}  git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
 # YAPF
-infra/tools/yapf git_revision:c1deb69c5f62477d1e28268f6f4d42acfbf1b7b2
+infra/tools/yapf git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
