@@ -26,6 +26,9 @@ infra/tools/luci/led/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d6
 # LogDog CLI client
 infra/tools/luci/logdog/logdog/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
+# LUCI auth tool
+infra/tools/luci-auth/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
+
 # Lucicfg tool
 infra/tools/luci/lucicfg/${platform}  git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
 
