@@ -12,31 +12,31 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/bb/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/luci/gerrit/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/luci/isolated/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/luci/led/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/luci/logdog/logdog/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/luci-auth/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform}  git_revision:c21bd509404f8dd1cd8870d71847721cde7ee3e5
+infra/tools/luci/lucicfg/${platform}  git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/luci/vpython/${platform} git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # preview_email
-infra/tools/preview_email/${platform}  git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/preview_email/${platform}  git_revision:e4b14a60852d13510f553435473fc8b6880923eb
 
 # YAPF
-infra/tools/yapf git_revision:44055b050b39a0d819350c55397180c6f7b17f4e
+infra/tools/yapf git_revision:e4b14a60852d13510f553435473fc8b6880923eb
