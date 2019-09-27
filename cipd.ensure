@@ -21,7 +21,7 @@ infra/tools/luci/gerrit/${platform} git_revision:2155d0d436bf346333810cc35279106
 infra/tools/luci/isolated/${platform} git_revision:2155d0d436bf346333810cc352791063e1dda952
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:4dc2c26daea364a8ea5c150f670b1999d63005a1
+infra/tools/luci/led/${platform} git_revision:3d5f47f7421316958074b63b7a5093b8b01a039c
 
 # LogDog CLI client
 infra/tools/luci/logdog/logdog/${platform} git_revision:2155d0d436bf346333810cc352791063e1dda952
