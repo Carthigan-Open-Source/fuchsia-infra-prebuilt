@@ -16,7 +16,7 @@ import os
 import platform
 import subprocess
 import sys
-import tempfile
+import urlparse
 
 
 SCRIPT_DIR = os.path.dirname(__file__)
@@ -72,6 +72,8 @@ def actual_hash(path):
 
 
 def expected_hash():
+  """Pulls expected hash from digests file."""
+
   with open(DIGESTS_FILE, 'r') as ins:
     for line in ins:
       line = line.strip()
@@ -86,25 +88,46 @@ def expected_hash():
 
 
 def client_bytes():
+  """Pull down the CIPD client and return it as a bytes object.
+
+  Often CIPD_HOST returns a 302 FOUND with a pointer to storage.googleapis.com,
+  so this needs to handle redirects, but it shouldn't require the initial
+  response to be a redirect either.
+  """
+
   with open(VERSION_FILE, 'r') as ins:
     version = ins.read().strip()
 
-  # TODO(mohrr) do this with httplib instead of curl
-  cmd = [
-      'curl',
-      '--fail',
-      '--progress-bar',
-      'https://{host}/client?platform={platform}-{arch}&'
-      'version={version}'.format(
-          host=CIPD_HOST,
-          platform=platform_normalized(),
-          arch=arch_normalized(),
-          version=version),
-      '--user-agent', user_agent(),
-      '--location',
-      '--output', '-',
-  ]
-  return subprocess.check_output(cmd)
+  conn = httplib.HTTPSConnection(CIPD_HOST)
+  path = '/client?platform={platform}-{arch}&version={version}'.format(
+      platform=platform_normalized(),
+      arch=arch_normalized(),
+      version=version)
+
+  for _ in range(10):
+    conn.request('GET', path)
+    res = conn.getresponse()
+    # Have to read the response before making a new request, so make sure
+    # we always read it.
+    content = res.read()
+
+    # Found client bytes.
+    if res.status == httplib.OK:
+      return content
+
+    # Redirecting to another location.
+    elif res.status == httplib.FOUND:
+      location = res.getheader('location')
+      url = urlparse.urlparse(location)
+      if url.netloc != conn.host:
+        conn = httplib.HTTPSConnection(url.netloc)
+      path = '{}?{}'.format(url.path, url.query)
+
+    # Some kind of error in this response.
+    else:
+      break
+
+  raise Exception('failed to download client')
 
 
 def bootstrap():
