@@ -30,7 +30,7 @@ infra/tools/luci/logdog/logdog/${platform} git_revision:1c424ea982c1f7e165c6e9c1
 infra/tools/luci-auth/${platform} git_revision:1c424ea982c1f7e165c6e9c19a4517970d5885f4
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform}  git_revision:54dac392a6e1ec6f2c90a6deef9ef7779567241d
+infra/tools/luci/lucicfg/${platform}  git_revision:9752329002811a33ae188d6ba602243237a1d447
 
 # vpython
 infra/tools/luci/vpython/${platform} git_revision:1c424ea982c1f7e165c6e9c19a4517970d5885f4
