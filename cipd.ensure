@@ -12,31 +12,31 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/bb/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci/gerrit/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci/isolated/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci/led/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci/logdog/logdog/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci-auth/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform}  git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci/lucicfg/${platform}  git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/luci/vpython/${platform} git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # preview_email
-infra/tools/preview_email/${platform}  git_revision:729d131dbec2819048fda775bf4a25b70dd1252f
+infra/tools/preview_email/${platform}  git_revision:c7c2b63431f6b8467584826d59e22be883915614
 
 # YAPF
 # Keep in sync with tricium-recipes builder properties.
