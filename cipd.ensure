@@ -12,34 +12,34 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/bb/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/gerrit/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/isolated/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/led/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/logdog/logdog/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci-auth/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/lucicfg/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/swarming/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/luci/vpython/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:7b558d405bb1bafc4fb18e5dd92d9e02131c5524
+infra/tools/preview_email/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # YAPF
 # Keep in sync with tricium-recipes builder properties.
