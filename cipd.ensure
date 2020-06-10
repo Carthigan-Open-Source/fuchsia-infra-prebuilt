@@ -12,7 +12,8 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+# TODO(53793): Do not bump until the regression is resolved.
+infra/tools/bb/${platform} git_revision:fa6d9b62c88a7f4184f2e041819d781ca3847908
 
 # Gerrit CLI
 infra/tools/luci/gerrit/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
