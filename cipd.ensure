@@ -11,6 +11,10 @@ $ParanoidMode CheckPresence
 
 @Subdir tools
 
+# Black formatter
+# To update, see https://fuchsia.googlesource.com/infra/black/+/master/
+fuchsia/tools/black/${platform} version:19.10b0
+
 # Buildbucket CLI
 # TODO(53793): Do not bump until the regression is resolved.
 infra/tools/bb/${platform} git_revision:fa6d9b62c88a7f4184f2e041819d781ca3847908
