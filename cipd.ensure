@@ -47,5 +47,5 @@ infra/tools/luci/vpython/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395
 infra/tools/preview_email/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
 
 # YAPF
-# Keep in sync with tricium-recipes builder properties.
-infra/tools/yapf git_revision:2155d0d436bf346333810cc352791063e1dda952
+# Keep in sync with fuchsia/prebuilts.
+infra/tools/yapf git_revision:c3517c148417dc7c53141c4edda4a85765b04c62
