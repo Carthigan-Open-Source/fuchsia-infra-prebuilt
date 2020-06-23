@@ -20,31 +20,31 @@ fuchsia/tools/black/${platform} version:19.10b0
 infra/tools/bb/${platform} git_revision:fa6d9b62c88a7f4184f2e041819d781ca3847908
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/gerrit/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/isolated/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/led/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/logdog/logdog/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci-auth/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/lucicfg/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/swarming/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/luci/vpython/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:8d8fc09592f1dbf99ceb32a637f395103101031e
+infra/tools/preview_email/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
 
 # YAPF
 # Keep in sync with fuchsia/prebuilts.
