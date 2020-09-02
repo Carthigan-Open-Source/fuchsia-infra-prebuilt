@@ -15,36 +15,42 @@ $ParanoidMode CheckPresence
 # To update, see https://fuchsia.googlesource.com/infra/black/+/master/
 fuchsia/tools/black/${platform} version:19.10b0
 
+#
+# LUCI tools
+# To update, see https://ci.chromium.org/p/infra/g/infra/console for luci-go
+# rolls.
+#
+
 # Buildbucket CLI
-# TODO(53793): Do not bump until the regression is resolved.
-infra/tools/bb/${platform} git_revision:fa6d9b62c88a7f4184f2e041819d781ca3847908
+infra/tools/bb/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/gerrit/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/isolated/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/led/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/logdog/logdog/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci-auth/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/lucicfg/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/swarming/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/luci/vpython/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:fd6d3da363340bef03260ee0acd86583fc54f7d0
+infra/tools/preview_email/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+
 
 # YAPF
 # Keep in sync with fuchsia/prebuilts.
