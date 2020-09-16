@@ -50,8 +50,3 @@ infra/tools/luci/vpython/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a439
 
 # preview_email
 infra/tools/preview_email/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
-
-
-# YAPF
-# Keep in sync with fuchsia/prebuilts.
-infra/tools/yapf git_revision:c3517c148417dc7c53141c4edda4a85765b04c62
