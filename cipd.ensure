@@ -22,31 +22,31 @@ fuchsia/tools/black/${platform} version:19.10b0
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/bb/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/gerrit/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/isolated/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/led/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/logdog/logdog/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci-auth/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/lucicfg/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/swarming/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/luci/vpython/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:3faa8f7f5fccac626b79ce2fe5a43993f80d8af2
+infra/tools/preview_email/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
