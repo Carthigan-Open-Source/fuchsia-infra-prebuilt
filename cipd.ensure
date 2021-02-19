@@ -22,31 +22,31 @@ fuchsia/tools/black/${platform} version:19.10b0
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/bb/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/gerrit/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/isolated/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/led/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/logdog/logdog/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci-auth/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # Lucicfg tool
-infra/tools/luci/lucicfg/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/lucicfg/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/swarming/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/luci/vpython/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:d8b7d81ba05a6575328580f4ae39e361c57e96dc
+infra/tools/preview_email/${platform} git_revision:61bd8cf7b80a5d25a0ced3660d54cfd65f45aec8
