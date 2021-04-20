@@ -13,7 +13,7 @@ $ParanoidMode CheckPresence
 
 # Black formatter
 # To update, see https://fuchsia.googlesource.com/infra/black/+/master/
-fuchsia/tools/black/${platform} version:19.10b0
+fuchsia/tools/black/${platform} version:20.8b1
 
 #
 # LUCI tools
