@@ -22,33 +22,33 @@ fuchsia/tools/black/${platform} version:20.8b1
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/bb/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/gerrit/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/isolated/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/led/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/logdog/logdog/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci-auth/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # Lucicfg tool
 # Keep in sync with //integration/infra/config/cipd.ensure, which is the source
 # of truth for the lucicfg version used by the infra configs.
-infra/tools/luci/lucicfg/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/lucicfg/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/swarming/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/luci/vpython/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:127e72433072f8002f1b50803fdcf9ce789ed14d
+infra/tools/preview_email/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
