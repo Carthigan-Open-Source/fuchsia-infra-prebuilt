@@ -24,6 +24,9 @@ fuchsia/tools/black/${platform} version:20.8b1
 # Buildbucket CLI
 infra/tools/bb/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
+# Cas client
+infra/tools/luci/cas/${platform} git_revision:263ff6eb276e51fa33f4f2f2d9dc5fd13a7fbc44
+
 # Gerrit CLI
 infra/tools/luci/gerrit/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
 
