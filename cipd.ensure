@@ -22,36 +22,36 @@ fuchsia/tools/black/${platform} version:20.8b1
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/bb/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # Cas client
-infra/tools/luci/cas/${platform} git_revision:263ff6eb276e51fa33f4f2f2d9dc5fd13a7fbc44
+infra/tools/luci/cas/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/gerrit/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/isolated/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/led/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/logdog/logdog/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci-auth/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # Lucicfg tool
 # Keep in sync with //integration/infra/config/cipd.ensure, which is the source
 # of truth for the lucicfg version used by the infra configs.
-infra/tools/luci/lucicfg/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/lucicfg/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/swarming/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/luci/vpython/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:07ac9b8bc22d76f0e7198bfaa61bb9875b8c82ac
+infra/tools/preview_email/${platform} git_revision:9e97f2af88baf91053de1e657f17200d56e512f1
