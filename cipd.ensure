@@ -50,8 +50,18 @@ infra/tools/luci/lucicfg/${platform} git_revision:9d907c02124facf5467d89e6409235
 # swarming
 infra/tools/luci/swarming/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
 
-# vpython
-infra/tools/luci/vpython/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
-
 # preview_email
 infra/tools/preview_email/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+
+# vpython
+@Subdir tools/vpython_upstream
+infra/tools/luci/vpython/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+
+# Chromium-managed python3 (required by vpython3)
+# Keep version in sync with https://chromium.googlesource.com/chromium/tools/depot_tools/+/main/bootstrap/manifest.txt
+# TODO(crbug.com/1176014): Assuming gLinux Python 3.9 doesn't have the same
+# issues as 3.8, this will likely no longer be necessary once vpython supports
+# Python 3.9. At that point we can delete this shim and go back to running
+# vpython3 directly by moving it back to the top level of the "tools" directory.
+@Subdir tools/python3
+infra/3pp/tools/cpython3/${platform} version:2@3.8.10.chromium.20
