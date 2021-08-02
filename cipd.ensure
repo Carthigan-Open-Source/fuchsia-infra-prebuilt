@@ -33,9 +33,6 @@ infra/tools/luci/gerrit/${platform} git_revision:9d907c02124facf5467d89e64092350
 # Isolated
 infra/tools/luci/isolated/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
 
-# LUCI editor
-infra/tools/luci/led/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
-
 # LogDog CLI client
 infra/tools/luci/logdog/logdog/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
 
@@ -52,6 +49,10 @@ infra/tools/luci/swarming/${platform} git_revision:9d907c02124facf5467d89e640923
 
 # preview_email
 infra/tools/preview_email/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+
+# LUCI editor
+@Subdir tools/led_upstream
+infra/tools/luci/led/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
 
 # vpython
 @Subdir tools/vpython_upstream
