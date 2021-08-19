@@ -22,41 +22,40 @@ fuchsia/tools/black/${platform} version:20.8b1
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/bb/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # Cas client
-infra/tools/luci/cas/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/cas/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/gerrit/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # Isolated
-infra/tools/luci/isolated/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/isolated/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
+
+# LUCI editor
+infra/tools/luci/led/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/logdog/logdog/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci-auth/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # Lucicfg tool
 # Keep in sync with //integration/infra/config/cipd.ensure, which is the source
 # of truth for the lucicfg version used by the infra configs.
-infra/tools/luci/lucicfg/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/lucicfg/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/swarming/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
-
-# LUCI editor
-@Subdir tools/led_upstream
-infra/tools/luci/led/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/preview_email/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # vpython
 @Subdir tools/vpython_upstream
-infra/tools/luci/vpython/${platform} git_revision:9d907c02124facf5467d89e64092350a8c983ed5
+infra/tools/luci/vpython/${platform} git_revision:508e3e679a3cfed306412c9f83be03b085d69aee
 
 # Chromium-managed python3 (required by vpython3)
 # Keep version in sync with https://chromium.googlesource.com/chromium/tools/depot_tools/+/main/bootstrap/manifest.txt

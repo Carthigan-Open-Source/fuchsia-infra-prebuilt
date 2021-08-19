@@ -39,37 +39,3 @@ exec "${tools_dir}/vpython_upstream/vpython" "$@"
 
 chmod +x "${script_root}/tools/vpython"
 chmod +x "${script_root}/tools/vpython3"
-
-# *Ugly hack*: `led edit-recipe-bundle` is incompatible with builds that have
-# property versioning enabled, because it overrides the build's executable so
-# recipe_bootstrap doesn't run, so versioned properties aren't passed to the
-# recipe. To avoid overriding the executable the -property-only flag is
-# required, so we want to set that flag on all fuchsia builders. Note that this
-# will render `led edit-recipe-bundle` unusable for builds that *don't* have
-# property versioning enabled, so we let the user set `-property-only=false` to
-# turn it off.
-# TODO(olivernewman): Delete this shim when led is capable of detecting on its
-# own whether a build uses a recipe-bootstrapping executable that should not be
-# overridden.
-echo '#!/usr/bin/env bash
-
-subcmd="$1"
-if [[ "$subcmd" == "edit-recipe-bundle" ]]; then
-  add_property_only=true
-  for arg in "$@"; do
-    if [[ "$arg" == *"-property-only"* ]]; then
-      add_property_only=false
-      break
-    fi
-  done
-  if $add_property_only; then
-    >&2 echo "edit-recipe-bundle: Setting -property-only=true"
-    set -- "$@" -property-only=true
-  fi
-fi
-
-tools_dir="$(dirname "$0")"
-exec "${tools_dir}/led_upstream/led" "$@"
-' > "${script_root}/tools/led"
-
-chmod +x "${script_root}/tools/led"
