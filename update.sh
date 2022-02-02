@@ -39,3 +39,7 @@ exec "${tools_dir}/vpython_upstream/vpython" "$@"
 
 chmod +x "${script_root}/tools/vpython"
 chmod +x "${script_root}/tools/vpython3"
+
+# Make sure that `python` on $PATH points to Python 2, as the recipe engine
+# assumes.
+ln -s -f "${script_root}/tools/python2/bin/python" "${script_root}/tools/python"

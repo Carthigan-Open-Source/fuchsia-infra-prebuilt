@@ -62,3 +62,12 @@ infra/tools/luci/vpython/${platform} git_revision:23d142175f4dc17791ff85df9b8af1
 # vpython3 directly by moving it back to the top level of the "tools" directory.
 @Subdir tools/python3
 infra/3pp/tools/cpython3/${platform} version:2@3.8.10.chromium.20
+
+# Chromium-managed python2
+# Recipes assume that a `python` executable is in $PATH and that it is Python 2,
+# so we include it here in case the system python installation does not satisfy
+# those requirements.
+# TODO(olivernewman): Delete once the recipe engine no longer depends on Python
+# 2 at all.
+@Subdir tools/python2
+infra/3pp/tools/cpython/${platform} version:2@2.7.18.chromium.40
