@@ -28,13 +28,16 @@ tools_dir="$(dirname "$0")"
 exec "${tools_dir}/vpython_upstream/vpython3" -vpython-interpreter "${tools_dir}/python3/bin/python3" "$@"
 ' > "${script_root}/tools/vpython3"
 
-# Write vpython wrapper. This is only necessary because vpython and vpython3 are
-# in the same CIPD package, so if we nest vpython3 in a subdirectory of "tools"
-# then we need to do the same for vpython.
+# Write vpython wrapper. gLinux no longer ships python2 by default, so we need
+# to make sure to use the vendored one.
+#
+# This is also necessary because vpython and vpython3 are in the same CIPD
+# package, so if we nest vpython3 in a subdirectory of "tools" then we need to
+# do the same for vpython.
 echo '#!/usr/bin/env bash
 
 tools_dir="$(dirname "$0")"
-exec "${tools_dir}/vpython_upstream/vpython" "$@"
+exec "${tools_dir}/vpython_upstream/vpython" -vpython-interpreter "${tools_dir}/python2/bin/python2" "$@"
 ' > "${script_root}/tools/vpython"
 
 chmod +x "${script_root}/tools/vpython"
