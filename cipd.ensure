@@ -12,7 +12,7 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Black formatter
-# To update, see https://fuchsia.googlesource.com/infra/black/+/master/
+# To update, see https://fuchsia.googlesource.com/infra/black/+/main/
 fuchsia/tools/black/${platform} version:20.8b1
 
 #
