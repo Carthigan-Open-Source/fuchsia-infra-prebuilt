@@ -12,7 +12,7 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Black formatter
-fuchsia/third_party/black/${platform} version:2@22.6.0.1
+fuchsia/third_party/black/${platform} version:2@23.1.0.1
 
 #
 # LUCI tools
