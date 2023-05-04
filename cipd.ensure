@@ -14,6 +14,9 @@ $ParanoidMode CheckPresence
 # Black formatter
 fuchsia/third_party/black/${platform} version:2@23.1.0.1
 
+# shac static checks tool. Pin to latest as it's unstable.
+fuchsia/shac/${platform} latest
+
 #
 # LUCI tools
 # To update, see https://ci.chromium.org/p/infra/g/infra/console for luci-go
