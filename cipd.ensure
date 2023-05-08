@@ -53,23 +53,4 @@ infra/tools/luci/swarming/${platform} git_revision:904cc4d81f59dc26b13f1101a0aba
 infra/tools/preview_email/${platform} git_revision:904cc4d81f59dc26b13f1101a0aba4b84ff33417
 
 # vpython
-@Subdir tools/vpython_upstream
 infra/tools/luci/vpython/${platform} git_revision:904cc4d81f59dc26b13f1101a0aba4b84ff33417
-
-# Chromium-managed python3 (required by vpython3)
-# Keep version in sync with https://chromium.googlesource.com/chromium/tools/depot_tools/+/main/bootstrap/manifest.txt
-# TODO(crbug.com/1176014): Assuming gLinux Python 3.9 doesn't have the same
-# issues as 3.8, this will likely no longer be necessary once vpython supports
-# Python 3.9. At that point we can delete this shim and go back to running
-# vpython3 directly by moving it back to the top level of the "tools" directory.
-@Subdir tools/python3
-infra/3pp/tools/cpython3/${platform} version:2@3.8.10.chromium.20
-
-# Chromium-managed python2
-# Recipes assume that a `python` executable is in $PATH and that it is Python 2,
-# so we include it here in case the system python installation does not satisfy
-# those requirements.
-# TODO(olivernewman): Delete once the recipe engine no longer depends on Python
-# 2 at all.
-@Subdir tools/python2
-infra/3pp/tools/cpython/${platform} version:2@2.7.18.chromium.40
