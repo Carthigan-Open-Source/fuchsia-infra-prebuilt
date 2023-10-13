@@ -24,33 +24,33 @@ fuchsia/shac/${platform} latest
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/bb/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # Cas client
-infra/tools/luci/cas/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/cas/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/gerrit/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/led/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/logdog/logdog/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci-auth/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # Lucicfg tool
 # Keep in sync with //integration/infra/config/cipd.ensure, which is the source
 # of truth for the lucicfg version used by the infra configs.
-infra/tools/luci/lucicfg/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/lucicfg/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/swarming/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/preview_email/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:0a35fee34668bcf15656fa6a3405f97957ca55f4
+infra/tools/luci/vpython/${platform} git_revision:584fe1968593ceaa816e80a2c2713fb30246041a
