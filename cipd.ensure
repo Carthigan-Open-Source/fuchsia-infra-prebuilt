@@ -12,7 +12,8 @@ $ParanoidMode CheckPresence
 @Subdir tools
 
 # Black formatter
-fuchsia/third_party/black/${platform} version:2@23.1.0.1
+# Keep in sync with https://fuchsia.googlesource.com/infra/recipes/+/HEAD/shac.ensure
+fuchsia/third_party/black/${platform} version:2@24.4.0.1
 
 # shac static checks tool. Pin to latest as it's unstable.
 fuchsia/shac/${platform} latest
