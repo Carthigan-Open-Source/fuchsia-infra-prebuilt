@@ -33,6 +33,9 @@ infra/tools/luci/cas/${platform} git_revision:d8f812eacd5cdcd9a5a283427e0b4e9aeb
 # Gerrit CLI
 infra/tools/luci/gerrit/${platform} git_revision:d8f812eacd5cdcd9a5a283427e0b4e9aeb2c1445
 
+# Gitiles CLI
+infra/tools/luci/gitiles/${platform} git_revision:d8f812eacd5cdcd9a5a283427e0b4e9aeb2c1445
+
 # LUCI editor
 infra/tools/luci/led/${platform} git_revision:d8f812eacd5cdcd9a5a283427e0b4e9aeb2c1445
 
