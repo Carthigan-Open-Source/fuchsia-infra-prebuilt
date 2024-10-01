@@ -20,41 +20,40 @@ fuchsia/shac/${platform} latest
 
 #
 # LUCI tools
-# To update, see https://ci.chromium.org/p/infra/g/infra/console for luci-go
-# rolls.
+#
+# Use the latest version of all tools so that we automatically get new
+# features/fixes. All of these tools should be relatively stable.
 #
 
 # Buildbucket CLI
-infra/tools/bb/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/bb/${platform} latest
 
 # Cas client
-infra/tools/luci/cas/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/cas/${platform} latest
 
 # Gerrit CLI
-infra/tools/luci/gerrit/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/gerrit/${platform} latest
 
 # Gitiles CLI
-infra/tools/luci/gitiles/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/gitiles/${platform} latest
 
 # LUCI editor
-infra/tools/luci/led/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/led/${platform} latest
 
 # LogDog CLI client
-infra/tools/luci/logdog/logdog/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/logdog/logdog/${platform} latest
 
 # LUCI auth tool
-infra/tools/luci-auth/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci-auth/${platform} latest
 
 # Lucicfg tool
-# Keep in sync with //integration/infra/config/cipd.ensure, which is the source
-# of truth for the lucicfg version used by the infra configs.
-infra/tools/luci/lucicfg/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/lucicfg/${platform} latest
 
 # swarming
-infra/tools/luci/swarming/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/swarming/${platform} latest
 
 # preview_email
-infra/tools/preview_email/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/preview_email/${platform} latest
 
 # vpython
-infra/tools/luci/vpython/${platform} git_revision:1f24d6dca4eec344189f3f068af3f3171bce4328
+infra/tools/luci/vpython/${platform} latest
