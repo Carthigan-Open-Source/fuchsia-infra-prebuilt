@@ -11,7 +11,7 @@ set -o pipefail
 # Increment this value when removing tools from cipd.ensure. That will ensure
 # the corresponding executables get removed from every user's prebuilts the next
 # time they run this script.
-VERSION="1"
+VERSION="2"
 
 script_root="$(cd "$(dirname "${BASH_SOURCE[0]}" )" && pwd)"
 

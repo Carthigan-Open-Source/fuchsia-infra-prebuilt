@@ -52,4 +52,4 @@ infra/tools/luci/swarming/${platform} latest
 infra/tools/preview_email/${platform} latest
 
 # vpython
-infra/tools/luci/vpython/${platform} latest
+infra/tools/luci/vpython3/${platform} latest
