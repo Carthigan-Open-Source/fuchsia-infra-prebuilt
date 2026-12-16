@@ -1,0 +1,55 @@
+# Copyright 2018 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+# Syntax: https://godoc.org/go.chromium.org/luci/cipd/client/cipd/ensure
+
+$VerifiedPlatform linux-amd64
+$VerifiedPlatform mac-amd64
+
+$ParanoidMode CheckPresence
+
+@Subdir tools
+
+# shac static checks tool. Pin to latest as it's unstable.
+fuchsia/shac/${platform} latest
+
+#
+# LUCI tools
+#
+# Use the latest version of all tools so that we automatically get new
+# features/fixes. All of these tools should be relatively stable.
+#
+
+# Buildbucket CLI
+infra/tools/bb/${platform} latest
+
+# Cas client
+infra/tools/luci/cas/${platform} latest
+
+# Gerrit CLI
+infra/tools/luci/gerrit/${platform} latest
+
+# Gitiles CLI
+infra/tools/luci/gitiles/${platform} latest
+
+# LUCI editor
+infra/tools/luci/led/${platform} latest
+
+# LogDog CLI client
+infra/tools/luci/logdog/logdog/${platform} latest
+
+# LUCI auth tool
+infra/tools/luci-auth/${platform} latest
+
+# Lucicfg tool
+infra/tools/luci/lucicfg/${platform} latest
+
+# swarming
+infra/tools/luci/swarming/${platform} latest
+
+# preview_email
+infra/tools/preview_email/${platform} latest
+
+# vpython
+infra/tools/luci/vpython3/${platform} latest
